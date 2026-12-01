@@ -30,6 +30,7 @@ environment:
 dependencies:
   cloud_functions: ^7.1.0
   cupertino_icons: ^2.0.0
+  cupertino_ui: ^1.1.7
   firebase_auth: ^7.1.0
   firebase_core: ^5.2.0
   flutter:
@@ -37,6 +38,7 @@ dependencies:
   flutter_state_notifier: ^1.0.0
   freezed_annotation: ^3.0.0
   json_annotation: ^4.12.0
+  material_ui: ^1.12.0
   provider: ^6.1.5
   url_launcher: ^6.3.3
 
